@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login/Register</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <nav class="navbar">Job Portal</nav>
+  <section class="auth">
+    <button onclick="toggleForm('login')">Login</button>
+    <button onclick="toggleForm('register')">Register</button>
+
+    <form id="loginForm" class="auth-form">
+      <h2>Login</h2>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+
+    <form id="registerForm" class="auth-form hidden">
+      <h2>Register</h2>
+      <input type="text" placeholder="Username" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+  <script src="JS/main.js"></script>
+</body>
+</html>

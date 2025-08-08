@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: aqua;
+}
+.navbar {
+  position: sticky;
+  top: 0;
+  background: hwb(73 38% 11%);
+  color: hsl(350, 86%, 57%);
+  padding: 10px;
+}
+.banner {
+  background: hsl(345, 72%, 65%);
+  padding: 20px;
+  text-align: center;
+}
+.categories ul {
+  list-style: none;
+  padding: 0;
+}
+.job-cards {
+  display: flex;
+  flex-wrap: wrap;
+}
+.job-card {
+  border: 1px solid hsl(320, 86%, 57%);
+  margin: 10px;
+  padding: 10px;
+  width: 200px;
+}
+.auth-form {
+  margin: 20px;
+}
+.hidden {
+  display: none;
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .job-listings {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filters {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

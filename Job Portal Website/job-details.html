@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Details</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <nav class="navbar">Job Portal</nav>
+  <section class="job-details">
+    <h2>Frontend Developer</h2>
+    <p>Full job description goes here...</p>
+    <form id="resumeForm">
+      <label>Name: <input type="text" name="name" required></label>
+      <label>Email: <input type="email" name="email" required></label>
+      <label>Resume: <input type="file" name="resume" accept=".pdf,.doc,.docx" required></label>
+      <button type="submit">Apply</button>
+    </form>
+    <div id="resumeMessage"></div>
+  </section>
+  <script src="JS/main.js"></script>
+</body>
+</html>
